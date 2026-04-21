@@ -1,0 +1,22 @@
+# Security: Do NOT commit private keys or certs
+*.key
+*.crt
+
+# Local configurations
+console_config.json
+
+# Logs and test data
+Repack/
+*.log
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
